@@ -1,4 +1,4 @@
-Small Game in Dutch
+Small game in Dutch
 Guess the five letter word in ten chances.
 
 Column 1: input player; Column 2: found letters; Column 3: letters found in the wrong place; Column 4: opportunities used
